@@ -7,7 +7,7 @@ WORKDIR /app
 RUN pip install pipenv
 
 
-COPY Pipfile* .
+COPY Pipfile* ./
 RUN pipenv install --system --deploy
 
 COPY argocd-ecr-updater.py .
